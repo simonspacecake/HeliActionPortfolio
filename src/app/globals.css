@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+:root {
+  --red: #C8102E;
+  --dark: #1C1C1E;
+  --mid: #4A4A4A;
+  --light: #F5F5F0;
+  --white: #FFFFFF;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--white);
+  color: var(--dark);
+  font-family: var(--font-inter), system-ui, sans-serif;
+}
