@@ -1,5 +1,6 @@
 # Summit Charter — Design Document
 Date: 2026-03-07
+Status: ✅ Implemented — see [implementation plan](./2026-03-08-summit-charter-implementation.md)
 
 ## Overview
 

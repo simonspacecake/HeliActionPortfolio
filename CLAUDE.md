@@ -22,11 +22,19 @@
 ## Brand
 - Primary red: `#C8102E`
 - Dark charcoal: `#1C1C1E`
+- Mid gray: `#4A4A4A`
 - Off-white: `#F5F5F0`
 - Font: Inter (Next.js font, applied in root layout)
+- CSS vars: `--red`, `--dark`, `--mid`, `--light` defined in `src/app/globals.css`
 - Images: Unsplash URLs — replace with AI-generated assets later
+- `next.config.ts` allows `images.unsplash.com` + `plus.unsplash.com` as remote domains
 
 ## Git
 - Remote: `https://github.com/simonspacecake/HeliActionPortfolio`
 - Branch: `master` (not `main`)
 - Commit style: `feat: add [Page] page with [key features]`
+
+## Docs
+- Design: `docs/plans/2026-03-07-summit-charter-design.md`
+- Implementation plan: `docs/plans/2026-03-08-summit-charter-implementation.md`
+- Session log: `docs/session-log.md`
